@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+.env
 
 # Node / Remotion
 remotion/node_modules/
@@ -24,6 +25,8 @@ npm-debug.log*
 *.fcpxml
 output/
 out/
+ai_output/
+ai_shorts_out/
 
 # macOS
 .DS_Store
