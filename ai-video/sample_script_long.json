@@ -1,0 +1,42 @@
+{
+  "title": "Complete AI Video Production Workflow in 2027",
+  "hook": "How solo creators turn one raw idea into studio-grade long-form videos and Shorts automatically.",
+  "scenes": [
+    {
+      "heading": "The Modern AI Creator Stack",
+      "narration": "Professional video editing used to take ten hours for a single ten-minute YouTube upload. Today, by combining AI scripting, neural voice synthesis, and automated timelines, you can build a complete production pipeline right on your Mac.",
+      "visual_prompt": "Wide cinematic shot of a minimalist creator desk with dual monitors showing video timelines and AI interfaces, warm key light, dark moody room",
+      "stock_query": "creator desk dual monitor setup"
+    },
+    {
+      "heading": "Chapter 1: Storyboard & Hook Design",
+      "narration": "Every high-retention long video starts with structure. First, an AI model converts your topic into scene-by-scene narration, chapter headings, and visual directions so nothing feels random.",
+      "visual_prompt": "Clean glass storyboard cards organizing video chapters in mid-air above a dark creative workstation, cinematic depth of field",
+      "stock_query": "creative planning notebook desk"
+    },
+    {
+      "heading": "Chapter 2: Neural Voice & Sound",
+      "narration": "Next, studio-grade neural text-to-speech generates natural voiceovers in Hindi or English, while background music sits softly underneath without overpowering dialogue.",
+      "visual_prompt": "Close-up of studio headphones and illuminated audio mixer faders in a dark recording booth, dramatic amber and teal lighting",
+      "stock_query": "audio mixer headphones studio"
+    },
+    {
+      "heading": "Chapter 3: Visuals & Ken Burns Motion",
+      "narration": "Whether you generate cinematic clips with Veo, render AI stills with Imagen, or pull HD B-roll from Pexels, gentle camera zoom keeps every frame visually alive.",
+      "visual_prompt": "Smooth camera dolly shot over dramatic mountain landscapes transitioning into futuristic city skyline at sunset, 4k cinema",
+      "stock_query": "cinematic mountain city aerial"
+    },
+    {
+      "heading": "Chapter 4: Captions & Shorts Repurposing",
+      "narration": "Finally, Whisper locks accurate subtitles onto your timeline, and your long video can automatically be sliced into nine-by-sixteen vertical Shorts for Instagram and YouTube.",
+      "visual_prompt": "Split screen showing a wide 16:9 YouTube timeline transforming into vertical 9:16 smartphone Reels clips, crisp studio render",
+      "stock_query": "smartphone social media video screen"
+    },
+    {
+      "heading": "Start Building Your Pipeline",
+      "narration": "All scripts and templates for this workflow are inside this repository. Customize your prompts, drop in background music, and render your next episode.",
+      "visual_prompt": "Minimalist dark studio outro screen with subtle glowing purple light trails, clean ultra-wide composition",
+      "stock_query": "dark neon light trails abstract"
+    }
+  ]
+}
