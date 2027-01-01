@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Remotion
+remotion/node_modules/
+remotion/out/
+npm-debug.log*
+
+# Media files (keep large raw/rendered videos out of Git)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.srt
+*.ass
+*.xml
+*.fcpxml
+output/
+out/
+
+# macOS
+.DS_Store
