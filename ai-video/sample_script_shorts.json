@@ -1,0 +1,30 @@
+{
+  "title": "3 AI Tools Jo Video Editing 10x Fast Karte Hain",
+  "hook": "Agar aap abhi bhi ghanton tak manually cuts laga rahe ho, toh ye 3 AI tools dekh lo.",
+  "scenes": [
+    {
+      "heading": "90% Editing Time Bachao",
+      "narration": "अगर आप अभी भी घंटों तक मैन्युअली वीडियो के साइलेंट पार्ट्स काट रहे हैं, तो आज तीन ऐसे एआई टूल्स जान लीजिए जो आपका काम मिनटों में कर देंगे।",
+      "visual_prompt": "Cinematic close-up of a video editor working on a glowing dark timeline on a sleek MacBook at night, purple neon rim lighting, 4k photorealistic",
+      "stock_query": "video editing computer screen night"
+    },
+    {
+      "heading": "1. Auto Silence Remover",
+      "narration": "नंबर एक: ऑटो एडिटर। यह एक फ्री ओपन-सोर्स टूल है जो आपके वीडियो से सारे खाली पॉज और सन्नाटे अपने आप काट देता है।",
+      "visual_prompt": "Futuristic audio waveform transforming into clean rhythmic cut blocks on a dark studio monitor, shallow depth of field, cinematic lighting",
+      "stock_query": "audio waveform studio monitor"
+    },
+    {
+      "heading": "2. AI Auto Subtitles",
+      "narration": "नंबर दो: फास्टर व्हिस्पर। इससे आप हिंदी, हिंग्लिश या इंग्लिश में एकदम सटीक कैप्शन सेकंडों में वीडियो पर लगा सकते हैं।",
+      "visual_prompt": "Dynamic glowing subtitles appearing over a creator speaking into a studio condenser microphone, dramatic dark studio lighting",
+      "stock_query": "podcast microphone studio speaking"
+    },
+    {
+      "heading": "3. Code-Based Motion Graphics",
+      "narration": "और नंबर तीन: रिमोशन। यह रिएक्ट कोड से प्रीमियम इंट्रो और मोशन ग्राफिक्स रेंडर करता है। लिंक बायो और डिस्क्रिप्शन में है, अभी ट्राई करें!",
+      "visual_prompt": "Sleek 3D glassmorphic motion graphics cards floating in dark space with vibrant purple and cyan glow, ultra sharp 4k",
+      "stock_query": "abstract 3d motion graphics dark"
+    }
+  ]
+}
